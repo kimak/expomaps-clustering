@@ -17,22 +17,32 @@
       "bundleIdentifier": "com.expomaps.app"
     },
     "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": ""
+        }
+      },
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true,
+      "edgeToEdgeEnabled": false,
       "package": "com.expomaps.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "expo-maps",
-      "expo-dev-client"
+      "expo-dev-client",
+      "expo-maps"
     ],
     "developmentClient": {
-      "silentLaunch": true
+      "silentLaunch": false,
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4efefa16-52d4-4e65-9433-160656765e11"
+      }
     }
   }
 }
