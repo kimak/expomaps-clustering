@@ -20,7 +20,7 @@
     "expo-status-bar": "~3.0.8",
     "react": "19.1.0",
     "react-native": "0.81.4",
-    "supercluster": "^8.0.1"
+    "react-native-clusterer": "^3.0.0"
   },
   "private": true
 }

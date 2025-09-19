@@ -2,7 +2,7 @@ import { StatusBar } from "expo-status-bar";
 import { StyleSheet, View, Alert, Platform } from "react-native";
 import { AppleMaps, GoogleMaps } from "expo-maps";
 import React, { useState, useEffect, useMemo, useCallback } from "react";
-import Supercluster from "supercluster";
+import Supercluster from "react-native-clusterer";
 
 const TROYES_CAMERA_POSITION = {
 	coordinates: { latitude: 48.2971626, longitude: 4.0746257 },
